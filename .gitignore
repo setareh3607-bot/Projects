@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# Data (فایل‌های بزرگ رو push نکن)
+data/*.csv
+data/*.xlsx
+data/*.zip
+data/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
